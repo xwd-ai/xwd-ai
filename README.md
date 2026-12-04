@@ -7,11 +7,15 @@
 
 武汉大学
 
-**[📖 技术博客](http://blog.xwd.info)** · **[代码仓库](https://github.com/xwd-ai?tab=repositories)** · **[🏸 Attention Group](https://github.com/attention-group)**
-
-我和几位朋友的 AI 学习小组。我们一起做 Agent 和 AI 应用，折腾沙箱，也约羽毛球。
+**[📖 技术博客](http://blog.xwd.info)** · **[代码仓库](https://github.com/xwd-ai?tab=repositories)** · **[🏸 GitHub 组织 · Attention Group](https://github.com/attention-group)**
 
 </div>
+
+## 🏸 我和朋友的 GitHub 组织
+
+**Attention Group** 是我和几位朋友一起建的 AI 学习小组。我们一起做 Agent 应用、试验沙箱，也约着打羽毛球。
+
+**[进入 Attention Group 组织主页 →](https://github.com/attention-group)**
 
 ## 最近在折腾什么
 

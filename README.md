@@ -2,12 +2,10 @@
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-banner.png">
-  <img src="assets/profile-banner.gif" width="960" alt="xwd / 噜噜 · Agents, AI Apps, Backend">
+  <img src="assets/profile-banner.gif" width="960" alt="你好，我是 xwd / 噜噜，关注 Agent 开发、AI 应用和后端开发。我的真实身份是 🏸 中国羽毛球大师赛一等奖选手的观看者、💬 国际人工智能领域资深对话框输入者、🧩 GitHub 全球开源项目免费使用专家。">
 </picture>
 
-# 你好，我是 xwd / 噜噜
-
-武汉大学 · Agent 开发 · AI 应用 · 后端开发
+武汉大学
 
 **[📖 技术博客](http://blog.xwd.info)** · **[代码仓库](https://github.com/xwd-ai?tab=repositories)**
 
@@ -28,12 +26,6 @@
 - **武汉大学**
 - **科大讯飞** · 实习经历
 - **商汤科技（SenseTime）** · 实习中
-
-## 我的隐藏身份
-
-> 🏸 中国羽毛球大师赛一等奖选手的 **观看者**<br>
-> 💬 国际人工智能领域 **资深对话框输入者**<br>
-> 🧩 GitHub 全球开源项目 **免费使用专家**
 
 <div align="center">
 

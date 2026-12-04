@@ -7,7 +7,9 @@
 
 武汉大学
 
-**[📖 技术博客](http://blog.xwd.info)** · **[代码仓库](https://github.com/xwd-ai?tab=repositories)**
+**[📖 技术博客](http://blog.xwd.info)** · **[代码仓库](https://github.com/xwd-ai?tab=repositories)** · **[🏸 Attention Group](https://github.com/attention-group)**
+
+我和几位朋友的 AI 学习小组。我们一起做 Agent 和 AI 应用，折腾沙箱，也约羽毛球。
 
 </div>
 
